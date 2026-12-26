@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">One Bit Away bounded modular lifts</title>
+  <desc id="desc">An original diagram showing exponentiated LCG observations, bounded hidden lifts, lattice reduction, and exact seed verification.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f5b942"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="300" rx="18" fill="#0b1020"/>
+  <text x="30" y="42" fill="#f8fafc" font-family="Arial,sans-serif" font-size="23" font-weight="700">ONE BIT AWAY | BOUNDED MODULAR LIFTS</text>
+  <g stroke="#f5b942" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M196 165 H211"/><path d="M388 165 H403"/><path d="M580 165 H595"/><path d="M772 165 H787"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <g><rect x="24" y="112" width="172" height="106" rx="12" fill="#162238" stroke="#35506e"/><text x="40" y="145" fill="#f8fafc" font-size="15" font-weight="700">OBSERVATION</text><text x="40" y="177" fill="#7dd3fc" font-size="14">z_i = MSB(x_i^e)</text></g>
+    <g><rect x="216" y="112" width="172" height="106" rx="12" fill="#162238" stroke="#35506e"/><text x="232" y="145" fill="#f8fafc" font-size="15" font-weight="700">HIDDEN LIFT</text><text x="232" y="177" fill="#7dd3fc" font-size="14">z_i 2^t + u_i</text></g>
+    <g><rect x="408" y="112" width="172" height="106" rx="12" fill="#162238" stroke="#35506e"/><text x="424" y="145" fill="#f8fafc" font-size="15" font-weight="700">LCG LINKS</text><text x="424" y="173" fill="#7dd3fc" font-size="12">x_(i+1)=a*x_i+c</text><text x="424" y="194" fill="#7dd3fc" font-size="12">mod p</text></g>
+    <g><rect x="600" y="112" width="172" height="106" rx="12" fill="#162238" stroke="#35506e"/><text x="616" y="145" fill="#f8fafc" font-size="15" font-weight="700">LLL / CVP</text><text x="616" y="177" fill="#7dd3fc" font-size="14">recover bounded u_i</text></g>
+    <g><rect x="792" y="112" width="172" height="106" rx="12" fill="#162238" stroke="#35506e"/><text x="808" y="145" fill="#f8fafc" font-size="15" font-weight="700">VERIFY</text><text x="808" y="177" fill="#7dd3fc" font-size="14">replay from seed</text></g>
+  </g>
+  <text x="30" y="262" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="15">Bounded unknowns turn truncated modular outputs into a short-vector search problem.</text>
+</svg>
